@@ -1,0 +1,22 @@
+[
+  {
+    "nombre": "Sistema de Gestión Académica",
+    "descripcion": "Automatiza notas, asistencia y matrículas.",
+    "fechaInicio": "2025-01-10",
+    "fechaFin": "2025-06-20",
+    "usuario": {
+      "id": 1
+    },
+    "activo": true
+  },
+  {
+    "nombre": "Plataforma Salud Viva",
+    "descripcion": "Gestión de citas médicas y seguimiento de pacientes.",
+    "fechaInicio": "2025-02-05",
+    "fechaFin": "2025-09-30",
+    "usuario": {
+      "id": 2
+    },
+    "activo": true
+  }
+]

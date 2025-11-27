@@ -1,0 +1,14 @@
+[
+  {
+    "nombre": "Juan Perez",
+    "email": "juan.perez@example.com",
+    "rol": "ADMIN",
+    "activo": true
+  },
+  {
+    "nombre": "Maria Lopez",
+    "email": "maria.lopez@example.com",
+    "rol": "USUARIO",
+    "activo": true
+  }
+]

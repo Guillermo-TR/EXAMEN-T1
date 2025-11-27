@@ -1,0 +1,22 @@
+[
+  {
+    "titulo": "Diseñar Base de Datos",
+    "descripcion": "Crear modelo ER, tablas y relaciones.",
+    "estado": "EN_PROGRESO",
+    "prioridad": "ALTA",
+    "proyecto": {
+      "id": 1
+    },
+    "activo": true
+  },
+  {
+    "titulo": "Crear Interfaz Inicial",
+    "descripcion": "Diseñar pantallas preliminares en Figma.",
+    "estado": "PENDIENTE",
+    "prioridad": "MEDIA",
+    "proyecto": {
+      "id": 2
+    },
+    "activo": true
+  }
+]
